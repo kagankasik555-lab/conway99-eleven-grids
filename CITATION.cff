@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these certificates, please cite the accompanying preprint."
+title: "Eleven 3x3 grids with anti-isomorphic matchings: a short proof and a formal proof for srg(99,14,1,2)"
+authors:
+  - family-names: "Aşık"
+    given-names: "Kağan"
+    affiliation: "Çemberlitaş Anadolu Lisesi, İstanbul, Türkiye"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/kagankasik555-lab/conway99-eleven-grids"
+keywords:
+  - "strongly regular graph"
+  - "Conway 99-graph"
+  - "SAT"
+  - "LRAT"
+  - "Lean 4"
+  - "formal verification"

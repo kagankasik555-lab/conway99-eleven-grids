@@ -1,0 +1,9 @@
+name = "ConwayDefs"
+defaultTargets = ["ConwayDefs", "gridcheck"]
+
+[[lean_lib]]
+name = "ConwayDefs"
+
+[[lean_exe]]
+name = "gridcheck"
+root = "GridCheck"

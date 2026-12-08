@@ -1,0 +1,7 @@
+.lake/
+__pycache__/
+*.cnf
+*.cnf.json
+*.lrat
+*.log
+lean/Ax.lean
