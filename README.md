@@ -131,13 +131,6 @@ declared in the DIMACS header differs (6,425,001 against 6,423,948).
 
 The gzipped files are listed in `certificates/SHA256SUMS`.
 
-## Use of AI tools
-
-This work was prepared with substantial help from AI systems. Claude (Anthropic) wrote the
-encodings, the tests and the Lean formalization, ran the solvers and checks, and drafted the
-preprint; ChatGPT (OpenAI) first proposed the linear-part argument of Section 4. See the
-acknowledgements in the preprint.
-
 ## Licence
 
 Code: MIT (see `LICENSE`). Certificates: CC BY 4.0
